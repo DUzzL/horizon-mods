@@ -19,6 +19,7 @@ An unofficial port of [Tweakeroo](https://github.com/sakura-ryoko/tweakeroo) by 
 ## Notes
 
 - Client side only. Synthetic clicks go through the game's own attack and use path, with vanilla's checks.
+- Multiplayer: some features may be disallowed by a server or trigger its anticheat. Check the server's rules before using them.
 - A native source mod built against Horizon Nightly 2026-11-22 (`f1bb66f`) and horizon-mixins `e59da90`. It uses Horizon's mod API and two small mixins where the API has no route (gamma and the breaking cooldown; the mouse look while the free camera or aim lock holds it), so it is made for exactly that build.
 
 ## Credits and licence
